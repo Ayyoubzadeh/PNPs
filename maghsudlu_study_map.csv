@@ -1,0 +1,627 @@
+mag_index,orig_index,study_id,article_title,match_score,source,Drug
+0,0,1,Antifungal and antibiofilm activities of bee venom loaded on chitosan nanoparticles: a novel approach for combating fungal human pathogens,12,All,Bee venom
+1,1,2,Levocetirizine Dihydrochloride-Loaded Chitosan Nanoparticles: Formulation and In Vitro Evaluation,8,All,Levocetirizine
+2,2,2,Levocetirizine Dihydrochloride-Loaded Chitosan Nanoparticles: Formulation and In Vitro Evaluation,8,All,Levocetirizine
+3,3,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+4,4,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+5,5,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+6,6,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+7,7,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+8,8,3,Evaluation of Efficacy of Surface Coated versus Encapsulated Influenza Antigens in Mannose–Chitosan Nanoparticle-Based Intranasal Vaccine in Swine,11,All,Influenza Antigens
+9,9,4,The impact of calcium phosphate on FITC-BSA loading of sonochemically prepared PLGA nanoparticles for inner ear drug delivery elucidated by two different fluorimetric quantification methods,8,All,FITC-BSA
+10,10,4,The impact of calcium phosphate on FITC-BSA loading of sonochemically prepared PLGA nanoparticles for inner ear drug delivery elucidated by two different fluorimetric quantification methods,8,All,FITC-BSA
+11,11,5,PLGA nanoparticles delivering CPT-11 combined with focused ultrasound inhibit platinum resistant ovarian cancer,8,All,CPT-11
+12,12,6,Gefitinib loaded PLGA and chitosan coated PLGA nanoparticles with magni fied cytotoxicity against A549 Lung cancer cell Lines,9,All,Gefitinib
+13,13,6,Gefitinib loaded PLGA and chitosan coated PLGA nanoparticles with magni fied cytotoxicity against A549 Lung cancer cell Lines,8,All,Gefitinib
+14,15,8,Folic-Acid-Conjugated Poly (Lactic-Co-Glycolic Acid) Nanoparticles Loaded with Gallic Acid Induce Glioblastoma Cell Death by Reactive-Oxygen-Species-Induced Stress,7,All,Gallic acid​
+15,16,9,The Chemotherapeutic Efficacy of Hyaluronic Acid Coated Polymeric Nanoparticles against Breast Cancer Metastasis in Female NCr-Nu/Nu Nude Mice,8,All,Doxorubicin HCL​
+16,17,9,The Chemotherapeutic Efficacy of Hyaluronic Acid Coated Polymeric Nanoparticles against Breast Cancer Metastasis in Female NCr-Nu/Nu Nude Mice,8,All,Doxorubicin HCL​
+17,19,11,Leflunomide Sustained Skin Delivery Based on Sulfobetaine-Modified Chitosan Nanoparticles Embedded in Biodegradable Polyesters Films,7,All,Leflunomide
+18,20,11,Leflunomide Sustained Skin Delivery Based on Sulfobetaine-Modified Chitosan Nanoparticles Embedded in Biodegradable Polyesters Films,7,All,Leflunomide
+19,21,12,"Poly(d,l-lactide-co-glycolide) (PLGA) Nanoparticles Loaded with Proteolipid Protein (PLP)—Exploring a New Administration Route",10,All,Rhodamine
+20,22,12,"Poly(d,l-lactide-co-glycolide) (PLGA) Nanoparticles Loaded with Proteolipid Protein (PLP)—Exploring a New Administration Route",10,All,Rhodamine
+21,23,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Astragaloside A
+22,24,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Astragaloside A
+23,25,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Icariin
+24,26,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Icariin
+25,27,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Notoginsenoside R1​
+26,28,13,Synthesis and Evaluation of Bone Targeting PLGA Nanoparticles Loaded with Components of Traditional Chinese Medicine Formulas,11,All,Notoginsenoside R1​
+27,29,14,Anti-TNFR2 Antibody-Conjugated PLGA Nanoparticles for Targeted Delivery of Adriamycin in Mouse Colon Cancer,8,All,Adriamycin
+28,30,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All,Curcumin
+29,31,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All,Curcumin
+30,32,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All,Curcumin
+31,33,16,Antiviral activity of chitosan nanoparticles encapsulating silymarin (Sil–CNPs) against SARSCoV-2 (in silico and in vitro study,7,All,Silymarin
+32,34,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+33,35,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+34,36,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+35,37,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+36,38,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+37,39,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+38,40,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+39,41,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+40,42,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+41,43,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+42,44,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,6,All,BRP-187
+43,45,17,Optimized Encapsulation of the FLAP/PGES-1 Inhibitor BRP-187 in PVA-Stabilized PLGA Nanoparticles Using Microfluidics,3,All,BRP-187
+44,46,18,Thymoquinone-encapsulated chitosan nanoparticles coated with polysorbate 80 as a novel treatment agent in a reserpine-induced depression animal model,10,All,Thymoquinone
+45,47,18,Thymoquinone-encapsulated chitosan nanoparticles coated with polysorbate 80 as a novel treatment agent in a reserpine-induced depression animal model,8,All,Thymoquinone
+46,48,19,The preparation of prochloraz pH-responsive nanocapsules by the Pickering emulsion polymerization method and the study of their performance,5,All,Prochloraz
+47,49,20,a-Santalol functionalized chitosan nanoparticles as efficient inhibitors of polo-like kinase in triple negative breast cancer,11,All,α-Santalol
+48,50,20,a-Santalol functionalized chitosan nanoparticles as efficient inhibitors of polo-like kinase in triple negative breast cancer,11,All,α-Santalol
+49,51,20,a-Santalol functionalized chitosan nanoparticles as efficient inhibitors of polo-like kinase in triple negative breast cancer,11,All,α-Santalol
+50,52,21,Antibacterial activity of fluoxetine-loaded starch nanocapsules,12,All,Fluoxetine hydrochloride
+51,53,21,Antibacterial activity of fluoxetine-loaded starch nanocapsules,12,All,Fluoxetine hydrochloride
+52,54,22,Hyaluronic Acid-Coated Chitosan Nanoparticles as an Active Targeted Carrier of Alpha Mangostin for Breast Cancer Cells,8,All,Alpha mangostin
+53,55,22,Hyaluronic Acid-Coated Chitosan Nanoparticles as an Active Targeted Carrier of Alpha Mangostin for Breast Cancer Cells,5,All,Alpha mangostin
+54,56,23,Novel Therapeutic Approach in PEGylated Chitosan Nanoparticles of Apigenin for the Treatment of Cancer via Oral Nanomedicine,6,All,Apigenin
+55,57,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",8,All,Linoleic acid
+56,58,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Linoleic acid
+57,59,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Linoleic acid
+58,60,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Linoleic acid
+59,61,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",8,All,Oleic acid
+60,62,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Oleic acid
+61,63,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Oleic acid
+62,64,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Oleic acid
+63,69,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",8,All,Thymol-conjugated oleic acid
+64,70,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Thymol-conjugated oleic acid
+65,71,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Thymol-conjugated oleic acid
+66,72,24,"Thymol-Modified Oleic and Linoleic Acids Encapsulated in Polymeric Nanoparticles: Enhanced Bioactivity, Stability, and Biomedical Potential",5,All,Thymol-conjugated oleic acid
+67,73,25,Chitosan Nanoparticles Embedded in In Situ Gel for Nasal Delivery of Imipramine Hydrochloride: Short-Term Stage Development and Controlled Release Evaluation,12,All,Imipramine hydrochloride
+68,75,25,Chitosan Nanoparticles Embedded in In Situ Gel for Nasal Delivery of Imipramine Hydrochloride: Short-Term Stage Development and Controlled Release Evaluation,12,All,Imipramine hydrochloride
+69,76,25,Chitosan Nanoparticles Embedded in In Situ Gel for Nasal Delivery of Imipramine Hydrochloride: Short-Term Stage Development and Controlled Release Evaluation,12,All,Imipramine hydrochloride
+70,79,27,Gas-blasting nanocapsules to accelerate carboplatin lysosome release and nucleus delivery for prostate cancer treatment,8,All,Carboplatin
+71,80,27,Gas-blasting nanocapsules to accelerate carboplatin lysosome release and nucleus delivery for prostate cancer treatment,5,All,Carboplatin
+72,81,27,Gas-blasting nanocapsules to accelerate carboplatin lysosome release and nucleus delivery for prostate cancer treatment,5,All,Carboplatin
+73,82,27,Gas-blasting nanocapsules to accelerate carboplatin lysosome release and nucleus delivery for prostate cancer treatment,5,All,Carboplatin
+74,86,29,Fabrication and characterization of hydrocortisone loaded Dextran-Poly Lactic-co-Glycolic acid micelle,8,All,Hydrocortisone
+75,88,31,Rapamycin-Loaded mPEG-PLGA Nanoparticles Ameliorate Hepatic Steatosis and Liver Injury in Non-alcoholic Fatty Liver Disease,9,All,Rapamycin
+76,89,32,"Ginsenoside Rg3-loaded, reactive oxygen species-responsive polymeric nanoparticles for alleviating myocardial ischemia_x0002_reperfusion injury",12,All,Ginsenoside Rg3
+77,90,33,"Fabrication, characterization and optimization of berberine-loaded PLA nanoparticles using coaxial electrospray for sustained drug release",8,All,Berberine
+78,91,34,PLGA Nanoparticle Platform for Trans-Ocular Barrier to Enhance Drug Delivery: A Comparative Study Based on the Application of Oligosaccharides in the Outer Membrane of Carriers,8,All,Triamcinolone acetonide
+79,92,34,PLGA Nanoparticle Platform for Trans-Ocular Barrier to Enhance Drug Delivery: A Comparative Study Based on the Application of Oligosaccharides in the Outer Membrane of Carriers,8,All,Triamcinolone acetonide
+80,93,34,PLGA Nanoparticle Platform for Trans-Ocular Barrier to Enhance Drug Delivery: A Comparative Study Based on the Application of Oligosaccharides in the Outer Membrane of Carriers,8,All,Triamcinolone acetonide
+81,94,34,PLGA Nanoparticle Platform for Trans-Ocular Barrier to Enhance Drug Delivery: A Comparative Study Based on the Application of Oligosaccharides in the Outer Membrane of Carriers,8,All,Triamcinolone acetonide
+82,95,35,Chitosan-Coated PLGA Nanoparticles for Enhanced Ocular Anti-Inflammatory Efficacy of Atorvastatin Calcium,8,All,Atorvastatin calcium
+83,96,36,Fluorinated-PLGA Nanoparticles for Enhanced Drug Encapsulation and 19F-NMR Detection,11,All,Dexamethasone
+84,97,36,Fluorinated-PLGA Nanoparticles for Enhanced Drug Encapsulation and 19F-NMR Detection,11,All,Dexamethasone
+85,98,36,Fluorinated-PLGA Nanoparticles for Enhanced Drug Encapsulation and 19F-NMR Detection,11,All,Leflunomide
+86,99,36,Fluorinated-PLGA Nanoparticles for Enhanced Drug Encapsulation and 19F-NMR Detection,11,All,Leflunomide
+87,103,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,12,All,Galantamine
+88,104,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,9,All,Galantamine
+89,105,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,8,All,Galantamine
+90,106,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,11,All,Galantamine
+91,107,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,8,All,Galantamine
+92,108,38,L-Cysteine Modified Chitosan Nanoparticles and Carbon-Based Nanostructures for the Intranasal Delivery of Galantamine,8,All,Galantamine
+93,109,39,"Synthesis, Characterization and In Vitro Evaluation of Chitosan Nanoparticles Physically Admixed with Lactose Microspheres for Pulmonary Delivery of Montelukast",8,All,Montelukast
+94,110,39,"Synthesis, Characterization and In Vitro Evaluation of Chitosan Nanoparticles Physically Admixed with Lactose Microspheres for Pulmonary Delivery of Montelukast",5,All,Montelukast
+95,111,39,"Synthesis, Characterization and In Vitro Evaluation of Chitosan Nanoparticles Physically Admixed with Lactose Microspheres for Pulmonary Delivery of Montelukast",8,All,Montelukast
+96,112,39,"Synthesis, Characterization and In Vitro Evaluation of Chitosan Nanoparticles Physically Admixed with Lactose Microspheres for Pulmonary Delivery of Montelukast",5,All,Montelukast
+97,113,40,Development of Turmeric Oil—Loaded Chitosan/Alginate Nanocapsules for Cytotoxicity Enhancement against Breast Cancer,8,All,Turmeric Oil
+98,114,42,Leflunomide Loaded Chitosan Nanoparticles for the Preparation of Aliphatic Polyester Based Skin Patches,7,All,Leflunomide
+99,116,44,Targeted Delivery of Curcumin to Polyethylene-Induced Osteolysis by Magnetically Guided Zoledronate-Anchored Poly Lactic-Co-Glycolic Acid Nanoparticles via Repressing NF-κB Signaling,8,All,Curcumin
+100,117,45,A bioanalytical UHPLC based method used for the quantifcation of Thymoquinone-loaded-PLGA-nanoparticles in the treatment of epilepsy,8,All,Thymoquinone
+101,118,45,A bioanalytical UHPLC based method used for the quantifcation of Thymoquinone-loaded-PLGA-nanoparticles in the treatment of epilepsy,8,All,Thymoquinone
+102,119,45,A bioanalytical UHPLC based method used for the quantifcation of Thymoquinone-loaded-PLGA-nanoparticles in the treatment of epilepsy,8,All,Thymoquinone
+103,120,45,A bioanalytical UHPLC based method used for the quantifcation of Thymoquinone-loaded-PLGA-nanoparticles in the treatment of epilepsy,8,All,Thymoquinone
+104,121,45,A bioanalytical UHPLC based method used for the quantifcation of Thymoquinone-loaded-PLGA-nanoparticles in the treatment of epilepsy,8,All,Thymoquinone
+105,122,46,Rhein laden pH-responsive polymeric nanoparticles for treatment of osteoarthritis,12,All,Rhein
+106,123,46,Rhein laden pH-responsive polymeric nanoparticles for treatment of osteoarthritis,8,All,Rhein
+107,126,48,Developed simvastatin chitosan nanoparticles co-crosslinked with tripolyphosphate and chondroitin sulfate for ASGPR-mediated targeted HCC delivery with enhanced oral bioavailability,8,All,Simvastatin
+108,127,49,Formulation of PPAR-gamma agonist as surface modified PLGA nanoparticles for non-invasive treatment of diabetic retinopathy: in vitro and in vivo evidences,7,All,Pioglitazone
+109,128,49,Formulation of PPAR-gamma agonist as surface modified PLGA nanoparticles for non-invasive treatment of diabetic retinopathy: in vitro and in vivo evidences,4,All,Pioglitazone
+110,129,50,"In Silico design of AVP (4–5) peptide and synthesis, characterization and in vitro activity of chitosan nanoparticles",12,All,AVP (4-5)-NH2 peptide
+111,130,51,Targeting Small Molecule Delivery to the Brain and Spinal Cord via Intranasal Administration of Rabies Virus Glycoprotein (RVG29)-Modified PLGA Nanoparticles,8,All,DiR
+112,131,52,Polymeric nanoparticles based on carboxymethyl chitosan in combination with painless microneedle therapy systems for enhancing transdermal insulin delivery,10,All,Insulin​
+113,132,52,Polymeric nanoparticles based on carboxymethyl chitosan in combination with painless microneedle therapy systems for enhancing transdermal insulin delivery,10,All,Insulin​
+114,133,52,Polymeric nanoparticles based on carboxymethyl chitosan in combination with painless microneedle therapy systems for enhancing transdermal insulin delivery,10,All,Insulin​
+115,134,52,Polymeric nanoparticles based on carboxymethyl chitosan in combination with painless microneedle therapy systems for enhancing transdermal insulin delivery,10,All,Insulin​
+116,135,53,"Lutein-Loaded, Biotin-Decorated Polymeric Nanoparticles Enhance Lutein Uptake in Retinal Cells",8,All,Lutein
+117,136,53,"Lutein-Loaded, Biotin-Decorated Polymeric Nanoparticles Enhance Lutein Uptake in Retinal Cells",8,All,Lutein
+118,137,54,Direct Quantification of Drug Loading Content in Polymeric Nanoparticles by Infrared Spectroscopy,8,All,Naringenin
+119,138,54,Direct Quantification of Drug Loading Content in Polymeric Nanoparticles by Infrared Spectroscopy,8,All,Naringenin
+120,139,54,Direct Quantification of Drug Loading Content in Polymeric Nanoparticles by Infrared Spectroscopy,8,All,Naringenin
+121,140,55,"Synthesis, Characterization, and Evaluation of Genistein-Loaded Zein/Carboxymethyl Chitosan Nanoparticles with Improved Water Dispersibility, Enhanced Antioxidant Activity, and Controlled Release Property",7,All,Genistein
+122,141,55,"Synthesis, Characterization, and Evaluation of Genistein-Loaded Zein/Carboxymethyl Chitosan Nanoparticles with Improved Water Dispersibility, Enhanced Antioxidant Activity, and Controlled Release Property",4,All,Genistein
+123,142,55,"Synthesis, Characterization, and Evaluation of Genistein-Loaded Zein/Carboxymethyl Chitosan Nanoparticles with Improved Water Dispersibility, Enhanced Antioxidant Activity, and Controlled Release Property",4,All,Genistein
+124,148,58,Immunoregulatory and Antimicrobial Activity of Bovine Neutrophil β-Defensin-5-Loaded PLGA Nanoparticles against Mycobacterium bovis,8,All,Bovine neutrophil β-defensin-5
+125,149,59,Electrodeposited Assembly of Additive-free Silk fibroin Coating from Pre-assembled Nanospheres for Drug Delivery,11,All,Vancomycin
+126,150,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,8,All,Budesonide
+127,151,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,8,All,Budesonide
+128,152,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,8,All,Budesonide
+129,153,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,5,All,Budesonide
+130,154,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,5,All,Budesonide
+131,155,60,Effect of Poly(vinyl alcohol) on Nanoencapsulation of Budesonide in Chitosan Nanoparticles via Ionic Gelation and Its Improved Bioavailability,5,All,Budesonide
+132,156,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All,Paclitaxel
+133,157,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All,Lapatinib
+134,158,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All,Paclitaxel
+135,159,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All,Lapatinib
+136,160,63,Dual-Target Peptide-Modified Erythrocyte Membrane-Enveloped PLGA Nanoparticles for the Treatment of Glioma,8,All,Euphorbia factor L1
+137,161,63,Dual-Target Peptide-Modified Erythrocyte Membrane-Enveloped PLGA Nanoparticles for the Treatment of Glioma,5,All,Euphorbia factor L1
+138,162,63,Dual-Target Peptide-Modified Erythrocyte Membrane-Enveloped PLGA Nanoparticles for the Treatment of Glioma,8,All,Euphorbia factor L1
+139,163,63,Dual-Target Peptide-Modified Erythrocyte Membrane-Enveloped PLGA Nanoparticles for the Treatment of Glioma,8,All,Euphorbia factor L1
+140,164,63,Dual-Target Peptide-Modified Erythrocyte Membrane-Enveloped PLGA Nanoparticles for the Treatment of Glioma,5,All,Euphorbia factor L1
+141,165,64,Nanospheres Loaded with Curcumin Improve the Bioactivity of Umbilical Cord Blood-Mesenchymal Stem Cells via c-Src Activation During the Skin Wound Healing Process,8,All,Curcumin
+142,167,66,Synthesis and Antitumor Activity of Doxycycline Polymeric Nanoparticles: Effect on Tumor Apoptosis in Solid Ehrlich Carcinoma,7,All,Doxycycline
+143,168,66,Synthesis and Antitumor Activity of Doxycycline Polymeric Nanoparticles: Effect on Tumor Apoptosis in Solid Ehrlich Carcinoma,7,All,Doxycycline
+144,170,67,Formulation and In-Vitro Characterization of Chitosan-Nanoparticles Loaded with the Iron Chelator Deferoxamine Mesylate (DFO),7,All,Deferoxamine mesylate
+145,172,67,Formulation and In-Vitro Characterization of Chitosan-Nanoparticles Loaded with the Iron Chelator Deferoxamine Mesylate (DFO),7,All,Deferoxamine mesylate
+146,174,69,A synergistic bactericidal efect of low-frequency and low-intensity ultrasound combined with levofoxacin-loaded PLGA nanoparticles on M. smegmatis in macrophages,10,All,Levofloxacin
+147,176,70,In Vitro Evaluation of Curcumin-Encapsulated Chitosan Nanoparticles against Feline Infectious Peritonitis Virus and Pharmacokinetics Study in Cats,11,All,Curcumin
+148,178,71,Microfluidic synthesis of curcumin loaded polymer nanoparticles with tunable drug loading and pH-triggered release,8,All,Curcumin
+149,179,72,The effect of drug loading and multiple administration on the protein corona formation and brain delivery property of PEG-PLA nanoparticles,12,All,Alpha mangostin
+150,180,73,Aminocellulose-Grafted Polymeric Nanoparticles for Selective Targeting of CHEK2-Deficient Colorectal Cancer,10,All,LCS-1
+151,182,74,Conjugated Polymer Nanoparticles Based on Copper Coordination for Real-Time Monitoring of pH-Responsive Drug Delivery,8,All,Doxorubicin HCL​
+152,183,74,Conjugated Polymer Nanoparticles Based on Copper Coordination for Real-Time Monitoring of pH-Responsive Drug Delivery,8,All,Doxorubicin HCL​
+153,185,76,"Clotrimazole-loaded N-(2-hydroxy)-propyl-3-trimethylammonium, O-palmitoyl chitosan nanoparticles for topical treatment of vulvovaginal candidiasis",12,All,Clotrimazole
+154,186,77,"Facile fabrication of robust, hyaluronic acid-surfaced and disulfide-crosslinked PLGA nanoparticles for tumor-targeted and reduction-triggered release of docetaxel",7,All,Docetaxel
+155,187,77,"Facile fabrication of robust, hyaluronic acid-surfaced and disulfide-crosslinked PLGA nanoparticles for tumor-targeted and reduction-triggered release of docetaxel",4,All,Docetaxel
+156,188,77,"Facile fabrication of robust, hyaluronic acid-surfaced and disulfide-crosslinked PLGA nanoparticles for tumor-targeted and reduction-triggered release of docetaxel",4,All,Docetaxel
+157,189,78,FK506-loaded PLGA nanoparticles improve long-term survival of a vascularized composite allograft in a murine model,7,All,Tacrolimus
+158,190,79,Oxidative Damage Induced by Phototoxic Pheophorbide a 17-Diethylene Glycol Ester Encapsulated in PLGA Nanoparticles,8,All,XL-8
+159,191,80,Alginate Calcium Microbeads Containing Chitosan Nanoparticles for Controlled Insulin Release,8,All,Insulin​
+160,192,81,"Synthesis of novel polymeric nanoparticles (methoxy-polyethylene glycol-chitosan/hyaluronic acid) containing 7-ethyl-10-hydroxycamptothecin for colon cancer therapy: in vitro, ex vivo and in vivo investigation",8,All,SN38
+161,194,83,Thermo- and ROS-Responsive Self-Assembled Polymer Nanoparticle Tracers for 19F MRI Theranostics,10,All,Doxorubicin
+162,195,83,Thermo- and ROS-Responsive Self-Assembled Polymer Nanoparticle Tracers for 19F MRI Theranostics,10,All+title-merge,GSK 429286
+163,196,85,Anti-CD44-Conjugated Olive Oil Liquid Nanocapsules for Targeting Pancreatic Cancer Stem Cells,12,All,Paclitaxel
+164,197,86,Hollow nanocapsules of NiFe hydroxides to enable doxorubicin delivery and combinational tumour therapy,8,All,Doxorubicin
+165,198,87,Acid-responsive endosomolytic polymeric nanoparticles with amplification of intracellular oxidative stress for prodrug delivery and activation,5,All,ProCPT
+166,199,87,Acid-responsive endosomolytic polymeric nanoparticles with amplification of intracellular oxidative stress for prodrug delivery and activation,5,All,ProCPT
+167,200,87,Acid-responsive endosomolytic polymeric nanoparticles with amplification of intracellular oxidative stress for prodrug delivery and activation,5,All,ProCPT
+168,201,88,Theranostic potential of biodegradable polymeric nanoparticles with paclitaxel and curcumin against breast carcinoma,8,All,Paclitaxel
+169,202,88,Theranostic potential of biodegradable polymeric nanoparticles with paclitaxel and curcumin against breast carcinoma,8,All,Curcumin
+170,203,89,Multifunctional tumor-targeted PLGA nanoparticles delivering Pt(IV)/siBIRC5 for US/ MRI imaging and overcoming ovarian cancer resistance,8,All,Platinum(4+)
+171,204,90,α-amyrin-loaded nanocapsules produce selective cytotoxic activity in leukemic cells,7,All,α-amyrin
+172,205,91,Combinatorial delivery of antigen and TLR agonists via PLGA nanoparticles modulates Leishmania major-infected-macrophages activation,12,All,Soluble Leishmania Antigen
+173,206,91,Combinatorial delivery of antigen and TLR agonists via PLGA nanoparticles modulates Leishmania major-infected-macrophages activation,12,All,R848 (Resiquimod)
+174,207,91,Combinatorial delivery of antigen and TLR agonists via PLGA nanoparticles modulates Leishmania major-infected-macrophages activation,12,All,Pam3CSK4
+175,208,92,Multiple-Coated PLGA Nanoparticles Loading Triptolide Attenuate Injury of a Cellular Model of Alzheimer’s Disease,8,All,Triptolide
+176,209,93,Microfluidic-based synthesized carboxymethyl chitosan nanoparticles containing metformin for diabetes therapy: In vitro and in vivo assessments,8,All,Metformin HCL
+177,210,94,Co-delivery of imidazolium Zn(II)salen and Origanum Syriacum essential oil by shrimp chitosan nanoparticles for antimicrobial applications,10,All,Origanum Syriacum essential oil
+178,211,94,Co-delivery of imidazolium Zn(II)salen and Origanum Syriacum essential oil by shrimp chitosan nanoparticles for antimicrobial applications,10,All,Zn(II)Salen
+179,212,94,Co-delivery of imidazolium Zn(II)salen and Origanum Syriacum essential oil by shrimp chitosan nanoparticles for antimicrobial applications,7,All,Origanum Syriacum essential oil
+180,213,94,Co-delivery of imidazolium Zn(II)salen and Origanum Syriacum essential oil by shrimp chitosan nanoparticles for antimicrobial applications,7,All,Zn(II)Salen
+181,218,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+182,219,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+183,220,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,5,All,Tacrolimus
+184,221,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+185,222,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+186,223,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+187,224,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+188,225,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+189,226,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+190,227,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+191,228,96,Tacrolimus-loaded chitosan nanoparticles for enhanced skin deposition and management of plaque psoriasis,8,All,Tacrolimus
+192,229,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,11,All,Methotrexate
+193,230,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,11,All,Methotrexate
+194,231,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,11,All,Methotrexate
+195,232,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,8,All,Methotrexate
+196,233,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,8,All,Methotrexate
+197,235,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,8,All,Methotrexate
+198,236,97,Lactobionic acid-modified thymine-chitosan nanoparticles as potential carriers for methotrexate delivery,8,All,Methotrexate
+199,237,99,Inhibition of cow’s milk allergy development in mice by oral delivery of β-lactoglobulin-derived peptides loaded PLGA nanoparticles is associated with systemic whey-specific immune silencing,10,All,Peptide 3
+200,238,99,Inhibition of cow’s milk allergy development in mice by oral delivery of β-lactoglobulin-derived peptides loaded PLGA nanoparticles is associated with systemic whey-specific immune silencing,8,All,Peptide 4
+201,239,100,"Design, synthesis, and antitumor activity of PLGA nanoparticles incorporating a discovered benzimidazole derivative as EZH2 inhibitor",8,All,Compound 30
+202,240,100,"Design, synthesis, and antitumor activity of PLGA nanoparticles incorporating a discovered benzimidazole derivative as EZH2 inhibitor",8,All,Compound 30
+203,241,101,Enhanced oral bioavailability and biodistribution of atractylodin encapsulated in PLGA nanoparticle in cholangiocarcinoma,10,All,Atractylodin
+204,242,101,Enhanced oral bioavailability and biodistribution of atractylodin encapsulated in PLGA nanoparticle in cholangiocarcinoma,10,All,Atractylodin
+205,243,102,Silk fibroin hydrogel/dexamethasone sodium phosphate loaded chitosan nanoparticles as a potential drug delivery system,12,All,Dexamethasone
+206,244,103,Synthesis of charged chitosan nanoparticles as functional biolubricant,11,All,Aspirin
+207,245,103,Synthesis of charged chitosan nanoparticles as functional biolubricant,11,All,Aspirin
+208,246,104,The PLGA nanoparticles for sustainable release of CGRP to ameliorate the inflammatory and vascular disorders in the lung of CGRP-deficient rats,10,All,CGRP 8-37
+209,247,104,The PLGA nanoparticles for sustainable release of CGRP to ameliorate the inflammatory and vascular disorders in the lung of CGRP-deficient rats,10,All,CGRP 8-37
+210,248,105,"Evaluation of Low Molecular Weight Cross Linked Chitosan Nanoparticles, to Enhance the Bioavailability of 5-Flourouracil",8,All,5-fluorouracil
+211,249,105,"Evaluation of Low Molecular Weight Cross Linked Chitosan Nanoparticles, to Enhance the Bioavailability of 5-Flourouracil",5,All,5-fluorouracil
+212,250,105,"Evaluation of Low Molecular Weight Cross Linked Chitosan Nanoparticles, to Enhance the Bioavailability of 5-Flourouracil",8,All,5-fluorouracil
+213,252,105,"Evaluation of Low Molecular Weight Cross Linked Chitosan Nanoparticles, to Enhance the Bioavailability of 5-Flourouracil",8,All,5-fluorouracil
+214,257,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,4,All,5-fluorouracil
+215,258,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,2,All,5-fluorouracil
+216,259,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All,5-fluorouracil
+217,264,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All,5-fluorouracil
+218,265,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All,5-fluorouracil
+219,266,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All,5-fluorouracil
+220,429,169,5-Fluorouracil-Loaded Folic-Acid-Fabricated Chitosan Nanoparticles for Site-Targeted Drug Delivery Cargo,3,All,5-fluorouracil
+221,254,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All-global,5-fluorouracil
+222,255,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All-global,5-fluorouracil
+223,261,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,8,All-global,5-fluorouracil
+224,262,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,8,All-global,5-fluorouracil
+225,263,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,8,All-global,5-fluorouracil
+226,264,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,8,All-reuse,5-fluorouracil
+227,256,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,5,All-global,5-fluorouracil
+228,266,106,Pharmacokinetic variables of medium molecular weight cross linked chitosan nanoparticles to enhance the bioavailability of 5-fluorouracil and reduce the acute oral toxicity,8,All-reuse,5-fluorouracil
+229,267,107,Afatinib-loaded inhalable PLGA nanoparticles for localized therapy of non-small cell lung cancer (NSCLC)—development and in-vitro efficacy,7,All-global,Afatinib
+230,268,107,Afatinib-loaded inhalable PLGA nanoparticles for localized therapy of non-small cell lung cancer (NSCLC)—development and in-vitro efficacy,7,All-global,Raloxifene HCL
+231,269,108,"In vitro and in vivo combinatorial anticancer effects of oxaliplatin- and resveratrol-loaded N,O-carboxymethyl chitosan nanoparticles against colorectal cancer",12,All-global,Oxaliplatin
+232,270,108,"In vitro and in vivo combinatorial anticancer effects of oxaliplatin- and resveratrol-loaded N,O-carboxymethyl chitosan nanoparticles against colorectal cancer",12,All-global,Resveratrol
+233,271,109,Synergistic chemo-photothermal cancer therapy of pH-responsive polymeric nanoparticles loaded IR825 and DTX with charge-reversal property,7,All-global,Docetaxel
+234,272,109,Synergistic chemo-photothermal cancer therapy of pH-responsive polymeric nanoparticles loaded IR825 and DTX with charge-reversal property,7,All-global,Docetaxel
+235,273,110,Fabrication and Characterization of Chitosan/Poly(Lactic-Co-glycolic Acid) Core-Shell Nanoparticles by Coaxial Electrospray Technology for Dual Delivery of Natamycin and Clotrimazole,9,All-global,Natamycin
+236,274,110,Fabrication and Characterization of Chitosan/Poly(Lactic-Co-glycolic Acid) Core-Shell Nanoparticles by Coaxial Electrospray Technology for Dual Delivery of Natamycin and Clotrimazole,9,All-global,Clotrimazole
+237,275,110,Fabrication and Characterization of Chitosan/Poly(Lactic-Co-glycolic Acid) Core-Shell Nanoparticles by Coaxial Electrospray Technology for Dual Delivery of Natamycin and Clotrimazole,9,All-global,Natamycin
+238,276,110,Fabrication and Characterization of Chitosan/Poly(Lactic-Co-glycolic Acid) Core-Shell Nanoparticles by Coaxial Electrospray Technology for Dual Delivery of Natamycin and Clotrimazole,9,All-global,Clotrimazole
+239,277,111,Dihydroartemisinin-Loaded Chitosan Nanoparticles Inhibit the Rifampicin-Resistant Mycobacterium tuberculosis by Disrupting the Cell Wall,8,All-global,Artenimol
+240,278,112,Berberine-Loaded Carboxylmethyl Chitosan Nanoparticles Ameliorate DSS-Induced Colitis and Remodel Gut Microbiota in Mice,8,All-global,Berberine
+241,279,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,7,All-global,Amiodarone
+242,280,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,4,All-global,Amiodarone
+243,281,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,4,All-global,Amiodarone
+244,282,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,4,All-global,Amiodarone
+245,283,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,4,All-global,Amiodarone
+246,284,113,Crucial Role of PLGA Nanoparticles in Mitigating the Amiodarone-Induced Pulmonary Toxicity,4,All-global,Amiodarone
+247,285,114,In vitro and in vivo evaluation of clastogenicity of second-line antitubercular drug loaded PLGA nanoparticles,8,All-global,Levofloxacin
+248,286,114,In vitro and in vivo evaluation of clastogenicity of second-line antitubercular drug loaded PLGA nanoparticles,8,All-global,Ethionamide
+249,287,115,Shelf-life extension of sweet basil leaves by edible coating with thyme volatile oil encapsulated chitosan nanoparticles,7,All-global,Thyme volatile oil
+250,288,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+251,289,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+252,290,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+253,291,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+254,506,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,2,All,5-fluorouracil
+255,293,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+256,294,116,Design and fabrication of hybrid triple-responsive κ-carrageenan-based nanospheres for controlled drug delivery,12,All-global,5-fluorouracil
+257,295,117,Preparation of chitosan nanoparticles as Ginkgo Biloba extract carrier: In vitro neuroprotective effect on oxidative stress-induced human neuroblastoma cells (SH-SY5Y),11,All-global,Ginkgo Biloba
+258,297,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,7,All-global,Cytarabine
+259,300,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+260,301,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+261,302,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+262,303,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+263,304,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+264,305,119,Folate functionalized chitosan nanoparticles as targeted delivery systems for improved anticancer efficiency of cytarabine in MCF-7 human breast cancer cell lines,8,All-global,S14
+265,306,120,Effective Antitumor of Orally Intestinal Targeting Penetrating Peptide-Loaded Tyroserleutide/PLGA Nanoparticles in Hepatocellular Carcinoma,10,All-global,Tyrosereleutide
+266,307,120,Effective Antitumor of Orally Intestinal Targeting Penetrating Peptide-Loaded Tyroserleutide/PLGA Nanoparticles in Hepatocellular Carcinoma,10,All-global,Tyrosereleutide
+267,308,121,Red blood cell-hitchhiking chitosan nanoparticles for prolonged blood circu_x0002_lation time of vitamin K,6,All-global,Vitamin K1
+268,309,122,Dual-Functional PLGA Nanoparticles Co-Loaded with Indocyanine Green and Resiquimod for Prostate Cancer Treatment,6,All-global,R848 (Resiquimod)
+269,310,122,Dual-Functional PLGA Nanoparticles Co-Loaded with Indocyanine Green and Resiquimod for Prostate Cancer Treatment,6,All-global,Indocyanine Green
+270,314,124,Boron phenyl alanine targeted ionic liquid decorated chitosan nanoparticles for mitoxantrone delivery to glioma cell line,12,All-global,Mitoxantrone
+271,316,124,Boron phenyl alanine targeted ionic liquid decorated chitosan nanoparticles for mitoxantrone delivery to glioma cell line,11,All-global,Mitoxantrone
+272,520,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,2,All,Docetaxel
+273,320,128,APTES monolayer coverage on self‑assembled magnetic nanospheres for controlled release of anticancer drug Nintedanib,8,All-global,Nintedanib
+274,322,130,Study effect of Baicalein encapsulated/loaded Chitosan-nanoparticle on allergic Asthma pathology in mouse model,6,All-global,Baicalein
+275,326,132,Robust antimicrobial photodynamic therapy with curcumin-poly (lactic-co-glycolic acid) nanoparticles against COVID-19: A preliminary in vitro study in Vero cell line as a model,8,All-global,Curcumin
+276,329,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,7,All-global,Alpha mangostin
+277,330,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,4,All-global,Alpha mangostin
+278,331,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,4,All-global,Alpha mangostin
+279,332,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,7,All-global,Alpha mangostin
+280,333,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,4,All-global,Alpha mangostin
+281,334,134,Mucoadhesive chitosan and thiolated chitosan nanoparticles containing alpha mangostin for possible Colon-targeted delivery,4,All-global,Alpha mangostin
+282,335,135,Chitosan Nanoparticles as a Promising Nanomaterial for Encapsulation of Pomegranate (Punica granatum L.) Peel Extract as a Natural Source of Antioxidants,12,All-global,Pomegranate Peel Extract
+283,337,135,Chitosan Nanoparticles as a Promising Nanomaterial for Encapsulation of Pomegranate (Punica granatum L.) Peel Extract as a Natural Source of Antioxidants,12,All-global,Pomegranate Peel Extract
+284,338,135,Chitosan Nanoparticles as a Promising Nanomaterial for Encapsulation of Pomegranate (Punica granatum L.) Peel Extract as a Natural Source of Antioxidants,12,All-global,Pomegranate Peel Extract
+285,339,136,Oregano and Thyme Essential Oils Encapsulated in Chitosan Nanoparticles as Effective Antimicrobial Agents against Foodborne Pathogens,8,All-global,Thymus capitatus essential oil
+286,340,136,Oregano and Thyme Essential Oils Encapsulated in Chitosan Nanoparticles as Effective Antimicrobial Agents against Foodborne Pathogens,8,All-global,Origanum vulgare essential oil
+287,341,137,PEGylated-PLGA nanoparticles coated with pH responsive tannic acid-Fe(III) complexes for reduced premature doxorubicin release and enhanced targeting in breast cancer,7,All-global,Doxorubicin
+288,342,137,PEGylated-PLGA nanoparticles coated with pH responsive tannic acid-Fe(III) complexes for reduced premature doxorubicin release and enhanced targeting in breast cancer,4,All-global,Doxorubicin
+289,346,139,Synthesis and characterization of biodegradable and antioxidant phosphazene-tannic acid nanospheres and their utilization as drug carrier material,9,All-global,R6G
+290,347,140,Appraisal of amiodarone-loaded PLGA nanoparticles for prospective safety and toxicity in a rat model,7,All-global,Amiodarone
+291,350,142,hTERT-molecular targeted therapy of ovarian cancer cells via folate-functionalized PLGA nanoparticles co-loaded with MNPs/siRNA/ wortmannin,12,All-global,Wortmannin
+292,351,143,Surface charge modulation of rifampicin-loaded PLA nanoparticles to improve antibiotic delivery in Staphylococcus aureus bioflms,11,All-global,Rifampin
+293,352,143,Surface charge modulation of rifampicin-loaded PLA nanoparticles to improve antibiotic delivery in Staphylococcus aureus bioflms,11,All-global,Rifampin
+294,353,144,Shelf-life extension of pomegranate arils using chitosan nanoparticles loaded with Satureja hortensis essential oil,10,All-global,Satureja hortensis essential oil
+295,354,144,Shelf-life extension of pomegranate arils using chitosan nanoparticles loaded with Satureja hortensis essential oil,10,All-global,Satureja hortensis essential oil
+296,355,144,Shelf-life extension of pomegranate arils using chitosan nanoparticles loaded with Satureja hortensis essential oil,10,All-global,Satureja hortensis essential oil
+297,356,145,Docetaxel-loaded PLGA nanoparticles to increase pharmacological sensitivity in MDA-MB-231 and MCF-7 breast cancer cells,12,All-global,Docetaxel
+298,357,145,Docetaxel-loaded PLGA nanoparticles to increase pharmacological sensitivity in MDA-MB-231 and MCF-7 breast cancer cells,12,All-global,Docetaxel
+299,358,145,Docetaxel-loaded PLGA nanoparticles to increase pharmacological sensitivity in MDA-MB-231 and MCF-7 breast cancer cells,12,All-global,Docetaxel
+300,359,146,PEG–PEI-modified gated N-doped mesoporous carbon nanospheres for pH/NIR light-triggered drug release and cancer phototherapy,9,All-global,Gemcitabine HCL
+301,530,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,3,All,Paclitaxel
+302,363,147,Polymeric Nanoparticles Simultaneously Delivering Paclitaxel Prodrug and Combretastatin A4 with Exceptionally High Drug Loading for Cancer Combination Therapy,10,All-global,Paclitaxel
+303,364,147,Polymeric Nanoparticles Simultaneously Delivering Paclitaxel Prodrug and Combretastatin A4 with Exceptionally High Drug Loading for Cancer Combination Therapy,10,All-global,Paclitaxel
+304,366,148,Treatment of Bleomycin‑induced Pulmonary Fibrosis by Intratracheal Instillation Administration of Ellagic Acid‑Loaded Chitosan Nanoparticles,7,All-global,Ellagic acid
+305,368,150,Metformin-loaded chitosan nanoparticles augment silver nanoparticle-induced radiosensitization in breast cancer cells during radiation therapy,12,All-global,Metformin
+306,369,151,Synthesis and Anticancer Activity Evaluation of Self- assembled Curcumin Loaded Gelatin − Oleic acid – Carboxymethyl Chitosan Nanoparticles on MCF-7 cells,8,All-global,Curcumin
+307,370,151,Synthesis and Anticancer Activity Evaluation of Self- assembled Curcumin Loaded Gelatin − Oleic acid – Carboxymethyl Chitosan Nanoparticles on MCF-7 cells,8,All-global,Curcumin
+308,371,151,Synthesis and Anticancer Activity Evaluation of Self- assembled Curcumin Loaded Gelatin − Oleic acid – Carboxymethyl Chitosan Nanoparticles on MCF-7 cells,10,All-global,Curcumin
+309,373,152,"Development, optimization and evaluation of chitosan nanoparticles of alendronate against Alzheimer’s disease in intracerebroventricular streptozotocin model for brain delivery",12,All-global,alendronate
+310,374,152,"Development, optimization and evaluation of chitosan nanoparticles of alendronate against Alzheimer’s disease in intracerebroventricular streptozotocin model for brain delivery",12,All-global,alendronate
+311,375,152,"Development, optimization and evaluation of chitosan nanoparticles of alendronate against Alzheimer’s disease in intracerebroventricular streptozotocin model for brain delivery",12,All-global,alendronate
+312,376,153,Oral delivery of metformin by chitosan nanoparticles for polycystic kidney disease,12,All-global,Metformin
+313,377,154,The thermal/pH-sensitive drug delivery system encapsulated by PAA based on hollow hybrid nanospheres with two silicon source,12,All-global,Doxorubicin HCL​
+314,378,155,Gold embedded chitosan nanoparticles with cell membrane mimetic polymer coating for pH-sensitive controlled drug release and cellular fluorescence imaging,11,All-global,Doxorubicin HCL​
+315,379,155,Gold embedded chitosan nanoparticles with cell membrane mimetic polymer coating for pH-sensitive controlled drug release and cellular fluorescence imaging,12,All-global,Doxorubicin HCL​
+316,380,155,Gold embedded chitosan nanoparticles with cell membrane mimetic polymer coating for pH-sensitive controlled drug release and cellular fluorescence imaging,12,All-global,Doxorubicin HCL​
+317,381,155,Gold embedded chitosan nanoparticles with cell membrane mimetic polymer coating for pH-sensitive controlled drug release and cellular fluorescence imaging,12,All-global,Doxorubicin HCL​
+318,382,156,Isotretinoin-Delonix polymeric nanoparticles: Potentials for skin follicular targeting in acne treatment,12,All-global,Isotretinoin
+319,384,157,Colon-targeted delivery of tacrolimus using pH-responsive polymeric nanoparticles for murine colitis therapy,12,All-global,Tacrolimus
+320,385,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+321,386,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+322,387,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+323,388,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+324,389,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+325,390,158,Clofazimine functionalized polymeric nanoparticles for brain delivery in the tuberculosis treatment,12,All-global,clofazimine
+326,391,159,Utilization of PLGA nanoparticles in yeast cell wall particle system for oral targeted delivery of exenatide to improve its hypoglycemic efficacy,8,All-global,Exenatide
+327,392,159,Utilization of PLGA nanoparticles in yeast cell wall particle system for oral targeted delivery of exenatide to improve its hypoglycemic efficacy,12,All-global,Exenatide
+328,393,160,"Paeonol-loaded PLGA nanoparticles as an oral drug delivery system: Design, optimization and evaluation",7,All-global,Paeonol
+329,394,161,α-Tocopherol-loaded reactive oxygen species-scavenging ferrocene nanocapsules with high antioxidant efficacy for wound healing,12,All-global,α-tocopherol
+330,395,161,α-Tocopherol-loaded reactive oxygen species-scavenging ferrocene nanocapsules with high antioxidant efficacy for wound healing,12,All-global,α-tocopherol
+331,396,161,α-Tocopherol-loaded reactive oxygen species-scavenging ferrocene nanocapsules with high antioxidant efficacy for wound healing,12,All-global,α-tocopherol
+332,397,161,α-Tocopherol-loaded reactive oxygen species-scavenging ferrocene nanocapsules with high antioxidant efficacy for wound healing,12,All-global,α-tocopherol
+333,398,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,8,All-global,Gemcitabine HCL
+334,399,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,5,All-global,Gemcitabine HCL
+335,400,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,5,All-global,Gemcitabine HCL
+336,401,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,5,All-global,Gemcitabine HCL
+337,402,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,5,All-global,Gemcitabine HCL
+338,403,162,Crafting a MolecularTrojanHorse:SialicAcid-ModifiedPLGA NanoparticlesforTargetedLungCancerTherapy,5,All-global,Gemcitabine HCL
+339,404,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,8,All-global,Doxorubicin HCL​
+340,405,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,5,All-global,Doxorubicin HCL​
+341,406,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,5,All-global,Doxorubicin HCL​
+342,407,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,8,All-global,Doxorubicin HCL​
+343,408,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,8,All-global,Doxorubicin HCL​
+344,409,163,Folic Acid-Conjugated Magnetic Oleoyl-Chitosan Nanoparticles for Controlled Release of Doxorubicin in Cancer Therapy,8,All-global,Doxorubicin HCL​
+345,410,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+346,411,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+347,412,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+348,413,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+349,414,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+350,415,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Surian leaf extract
+351,416,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+352,417,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+353,418,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+354,419,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+355,420,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+356,421,164,"Formulation Development of Natural Polymeric Nanoparticles, In Vitro Antiaging Evaluation, and Metabolite Profiling of Toona sinensis Leaf Extracts",8,All-global,Ethyl acetate fraction of Surian leaves
+357,422,165,Engineered PLGA Nanoparticles for Brain-Targeted Codelivery of Cannabidiol and pApoE2 through the Intranasal Route for the Treatment of Alzheimer’s Disease,7,All-global,Cannabidiol
+358,423,165,Engineered PLGA Nanoparticles for Brain-Targeted Codelivery of Cannabidiol and pApoE2 through the Intranasal Route for the Treatment of Alzheimer’s Disease,4,All-global,Cannabidiol
+359,425,167,Novel Therapeutic Approach in PEGylated Chitosan Nanoparticles of Apigenin for the Treatment of Cancer via Oral Nanomedicine,6,All-global,Apigenin
+360,426,168,Preparation and Evaluation of Modified Chitosan Nanoparticles Using Anionic Sodium Alginate Polymer for Treatment of Ocular Disease,11,All-global,Voriconazole
+361,427,168,Preparation and Evaluation of Modified Chitosan Nanoparticles Using Anionic Sodium Alginate Polymer for Treatment of Ocular Disease,8,All-global,Voriconazole
+362,428,169,5-Fluorouracil-Loaded Folic-Acid-Fabricated Chitosan Nanoparticles for Site-Targeted Drug Delivery Cargo,7,All-global,5-fluorouracil
+363,429,169,5-Fluorouracil-Loaded Folic-Acid-Fabricated Chitosan Nanoparticles for Site-Targeted Drug Delivery Cargo,7,All-reuse,5-fluorouracil
+364,430,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,8,All-global,Betulinic Acid
+365,431,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+366,432,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+367,433,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,8,All-global,Betulinic Acid
+368,434,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+369,435,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+370,436,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,8,All-global,Betulinic Acid
+371,437,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+372,438,170,Preparation of Betulinic Acid Galactosylated Chitosan Nanoparticles and Their Effect on Liver Fibrosis,5,All-global,Betulinic Acid
+373,439,171,Chitosan-Coated-PLGA Nanoparticles Enhance the Antitumor and Antimigration Activity of Stattic – A STAT3 Dimerization Blocker,11,All-global,Stattic
+374,440,171,Chitosan-Coated-PLGA Nanoparticles Enhance the Antitumor and Antimigration Activity of Stattic – A STAT3 Dimerization Blocker,8,All-global,Stattic
+375,441,172,Repurposing Itraconazole Loaded PLGA Nanoparticles for Improved Antitumor Efficacy in Non-Small Cell Lung Cancers,12,All-global,Itraconazole
+376,442,172,Repurposing Itraconazole Loaded PLGA Nanoparticles for Improved Antitumor Efficacy in Non-Small Cell Lung Cancers,9,All-global,Itraconazole
+377,443,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,8,All-global,Hexaconazole
+378,444,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Hexaconazole
+379,445,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Hexaconazole
+380,446,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Hexaconazole
+381,447,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,8,All-global,Dazomet
+382,448,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Dazomet
+383,449,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Dazomet
+384,450,173,Enhanced fungicidal efficacy on Ganoderma boninense by simultaneous co-delivery of hexaconazole and dazomet from their chitosan nanoparticles,5,All-global,Dazomet
+385,451,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,7,All-global,Docetaxel trihydrate
+386,452,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+387,453,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+388,454,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+389,455,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+390,456,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+391,457,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+392,458,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+393,459,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+394,460,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+395,461,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+396,462,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+397,463,174,Transferrin-Conjugated Docetaxel–PLGA Nanoparticles for Tumor Targeting: Influence on MCF-7 Cell Cycle,4,All-global,Docetaxel trihydrate
+398,464,175,Chitosan-Modified PLGA Nanoparticles for Control-Released Drug Delivery,8,All-global,Paclitaxel
+399,465,175,Chitosan-Modified PLGA Nanoparticles for Control-Released Drug Delivery,5,All-global,Paclitaxel
+400,466,175,Chitosan-Modified PLGA Nanoparticles for Control-Released Drug Delivery,5,All-global,Paclitaxel
+401,467,175,Chitosan-Modified PLGA Nanoparticles for Control-Released Drug Delivery,5,All-global,Paclitaxel
+402,468,176,Investigation of Chitosan Nanoparticles Loaded with Protocatechuic Acid (PCA) for the Resistance of Pyricularia oryzae Fungus against Rice Blast,9,All-global,Protocatechuic Acid
+403,469,177,Photodynamic Therapy of Ovarian Carcinoma Cells with Curcumin-Loaded Biodegradable Polymeric Nanoparticles,12,All-global,Curcumin
+404,470,178,Transferrin-Conjugated Polymeric Nanoparticle for Receptor-Mediated Delivery of Doxorubicin in Doxorubicin-Resistant Breast Cancer Cells,11,All-global,Doxorubicin
+405,471,178,Transferrin-Conjugated Polymeric Nanoparticle for Receptor-Mediated Delivery of Doxorubicin in Doxorubicin-Resistant Breast Cancer Cells,11,All-global,Doxorubicin
+406,472,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+407,473,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+408,474,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+409,475,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+410,476,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+411,477,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+412,478,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+413,479,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+414,480,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+415,481,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+416,482,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+417,484,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+418,485,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,8,All-global,Bovine Serum Albumin
+419,486,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,5,All-global,Bovine Serum Albumin
+420,487,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,5,All-global,Bovine Serum Albumin
+421,488,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,5,All-global,Bovine Serum Albumin
+422,489,179,Development and in vivo Evaluation of Chitosan Nanoparticles for the Oral Delivery of Albumin,5,All-global,Bovine Serum Albumin
+423,491,180,Enhanced targeting of prostate cancer‑initiating cells by salinomycin‑encapsulated lipid‑PLGA nanoparticles linked with CD44 antibodies,12,All-global,Salinomycin
+424,492,181,7-Dehydrocholesterol Encapsulated Polymeric Nanoparticles as a Radiation-Responsive Sensitizer for Enhancing Radiation Therapy,8,All-global,7-Dehydrocholesterol
+425,493,182,Tannic acid and vitamin E loaded PLGA nanoparticles ameliorate hepatic injury in a chronic alcoholic liver damage model via EGFR-AKT-STAT3 pathway,8,All-global,Tannic Acid
+426,494,182,Tannic acid and vitamin E loaded PLGA nanoparticles ameliorate hepatic injury in a chronic alcoholic liver damage model via EGFR-AKT-STAT3 pathway,8,All-global,Vitamin E
+427,498,184,Co-delivery of chlorin e6 and doxorubicin using PEGylated hollow nanocapsules for ‘all-in-one’ tumor theranostics,10,All-global,Doxorubicin HCL​
+428,499,184,Co-delivery of chlorin e6 and doxorubicin using PEGylated hollow nanocapsules for ‘all-in-one’ tumor theranostics,10,All-global,chlorin e6
+429,500,185,Preparation and in vitro evaluation of radiolabeled HA-PLGA nanoparticles as novel MTX delivery system for local treatment of rheumatoid arthritis,10,All-global,Methotrexate
+430,501,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-global,Benzamide
+431,502,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-global,Rutin
+432,503,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-global,5-fluorouracil
+433,504,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-global,5-fluorouracil
+434,505,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-global,5-fluorouracil
+435,507,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,7,All-global,5-fluorouracil
+436,507,186,Dual drug loaded PLGA nanospheres for synergistic efficacy in breast cancer therapy,11,All-reuse,5-fluorouracil
+437,508,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,8,All-global,Docetaxel
+438,509,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+439,510,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+440,511,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+441,512,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,8,All-global,Docetaxel
+442,513,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+443,514,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+444,515,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+445,516,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,8,All-global,Docetaxel
+446,517,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+447,518,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+448,519,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+449,520,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,8,All-reuse,Docetaxel
+450,521,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+451,522,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+452,523,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+453,524,187,A robust systematic design: Optimization and preparation of polymeric nanoparticles of PLGA for docetaxel intravenous delivery,5,All-global,Docetaxel
+454,525,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,12,All-global,Paclitaxel
+455,526,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,12,All-global,Paclitaxel
+456,527,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,12,All-global,Paclitaxel
+457,528,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,12,All-global,Paclitaxel
+458,584,198,Combination chemotherapy via poloxamer 188 surface‑modified PLGA nanoparticles that traverse the blood–brain–barrier in a glioblastoma model,3,All,Paclitaxel
+459,360,147,Polymeric Nanoparticles Simultaneously Delivering Paclitaxel Prodrug and Combretastatin A4 with Exceptionally High Drug Loading for Cancer Combination Therapy,3,All-global,Paclitaxel
+460,531,189,Development of PLGA nanoparticles for sustained release of a connexin43 mimetic peptide to target glioblastoma cells,6,All-global,Rhodamine B
+461,533,189,Development of PLGA nanoparticles for sustained release of a connexin43 mimetic peptide to target glioblastoma cells,8,All-global,αCT1 peptide
+462,534,190,Effect of Ultra-Small Chitosan Nanoparticles Doped with Brimonidine on the Ultra-Structure of the Trabecular Meshwork of Glaucoma Patients,11,All-global,Brimonidine Tartrate
+463,535,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,8,All-global,SN-38
+464,536,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,8,All-global,SN-38
+465,537,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,8,All-global,SN-38
+466,538,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,8,All-global,SN-38
+467,539,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+468,540,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+469,541,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+470,542,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+471,543,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+472,544,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+473,545,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+474,546,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+475,547,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+476,548,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+477,549,191,Microfluidic Manufacturing of SN-38-Loaded Polymer Nanoparticles with Shear Processing Control of Drug Delivery Properties,5,All-global,SN-38
+478,550,192,Facile Fabrication of Oxidation-Responsive Polymeric Nanoparticles for Effective Anticancer Drug Delivery,8,All-global,Curcumin
+479,551,192,Facile Fabrication of Oxidation-Responsive Polymeric Nanoparticles for Effective Anticancer Drug Delivery,5,All-global,Curcumin
+480,552,193,Synthesis of CSK-DEX-PLGA Nanoparticles for the Oral Delivery of Exenatide to Improve Its Mucus Penetration and Intestinal Absorption,8,All-global,Exenatide
+481,553,193,Synthesis of CSK-DEX-PLGA Nanoparticles for the Oral Delivery of Exenatide to Improve Its Mucus Penetration and Intestinal Absorption,8,All-global,Exenatide
+482,557,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,8,All-global,IR-780 iodide
+483,558,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,8,All-global,Docetaxel
+484,559,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,IR-780 iodide
+485,560,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+486,561,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,8,All-global,IR-780 iodide
+487,562,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+488,563,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,8,All-global,IR-780 iodide
+489,564,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+490,569,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,IR-780 iodide
+491,570,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+492,571,196,Application of pH-Responsive Fucoidan/Chitosan Nanoparticles to Improve Oral Quercetin Delivery,11,All-global,quercetin
+493,572,196,Application of pH-Responsive Fucoidan/Chitosan Nanoparticles to Improve Oral Quercetin Delivery,11,All-global,quercetin
+494,573,196,Application of pH-Responsive Fucoidan/Chitosan Nanoparticles to Improve Oral Quercetin Delivery,11,All-global,quercetin
+495,574,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,10,All-global,Sepiapterin
+496,575,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,10,All-global,Sepiapterin
+497,576,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,10,All-global,Sepiapterin
+498,577,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,10,All-global,Sepiapterin
+499,578,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,7,All-global,Sepiapterin
+500,579,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,7,All-global,Sepiapterin
+501,580,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,7,All-global,Sepiapterin
+502,581,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,7,All-global,Sepiapterin
+503,582,197,Enhanced Nanoencapsulation of Sepiapterin within PEG-PCL Nanoparticles by Complexation with Triacetyl-Beta Cyclodextrin,7,All-global,Sepiapterin
+504,583,198,Combination chemotherapy via poloxamer 188 surface‑modified PLGA nanoparticles that traverse the blood–brain–barrier in a glioblastoma model,8,All-global,Methotrexate
+505,529,188,In vitro evaluation of folate-modified PLGA nanoparticles containing paclitaxel for ovarian cancer therapy,3,All-global,Paclitaxel
+506,585,199,"Enhanced repellent and anti‑nutritional activities of polymeric nanoparticles containing essential oils against red flour beetle, Tribolium castaneum",5,All,Cinnamon Essential Oil
+507,586,199,"Enhanced repellent and anti‑nutritional activities of polymeric nanoparticles containing essential oils against red flour beetle, Tribolium castaneum",5,All,Garlic Essential Oil
+508,605,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,5,All,Terbinafine HCL
+509,606,202,Quercetin‑crosslinked chitosan nanoparticles: a potential treatment for allergic rhinitis,7,All,quercetin
+510,607,202,Quercetin‑crosslinked chitosan nanoparticles: a potential treatment for allergic rhinitis,11,All,quercetin
+511,608,202,Quercetin‑crosslinked chitosan nanoparticles: a potential treatment for allergic rhinitis,7,All,quercetin
+512,609,202,Quercetin‑crosslinked chitosan nanoparticles: a potential treatment for allergic rhinitis,7,All,quercetin
+513,610,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+514,611,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+515,612,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+516,613,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+517,614,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+518,615,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+519,616,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+520,617,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+521,618,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+522,619,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+523,620,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+524,621,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+525,622,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+526,623,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+527,624,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+528,625,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+529,626,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+530,627,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+531,628,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+532,629,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+533,630,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+534,631,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+535,632,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+536,633,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+537,634,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+538,635,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+539,636,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+540,637,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+541,638,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",5,All,Ginsenoside Rb1
+542,639,203,"Preparation, characterization and in vivo pharmacokinetic study of ginsenoside Rb1‑PLGA nanoparticles",8,All,Ginsenoside Rb1
+543,640,205,Synthesis of rice husk-loaded chitosan nanoparticles for treatment of amikacin-induced kidney injury in male rats,9,All,Rice husks extract
+544,641,206,Synthesis and characterization of folate functionalized core-shell pluronic/ chitosan nanoparticles against rheumatoid arthritis,6,All,Methotrexate
+545,642,206,Synthesis and characterization of folate functionalized core-shell pluronic/ chitosan nanoparticles against rheumatoid arthritis,6,All,Methotrexate
+546,643,207,Self-assembled amphiphilic quaternary ammonium chitosan nanocapsules for improving the therapeutic potential and bioavailability of Moringa oleifera polyphenols in safe cancer therapy,8,All,Moringa oleifera polyphenols
+547,644,208,Antimicrobial peptide-chitosan nanoparticles combat ETEC-induced bacterial infection in mice,12,All,3W-2 Antimicrobial Peptide
+548,645,209,"Artemisia annua L. essential oil-loaded chitosan nanoparticles: synthesis, characterization, in-vitro release kinetics, and acetylcholinesterase inhibition as a mode of action against plant-parasitic nematodes",6,All,Artemisia annua L. essential oil 
+549,646,210,Chitosan nanoparticles loaded with metformin and digoxin synergistically inhibit MCF-7 breast cancer cells through suppression of NOTCH-1 and HIF-1α gene expression,10,All,Metformin
+550,647,210,Chitosan nanoparticles loaded with metformin and digoxin synergistically inhibit MCF-7 breast cancer cells through suppression of NOTCH-1 and HIF-1α gene expression,10,All,Digoxin
+551,648,211,Developing antibacterial HB43 peptide-loaded chitosan nanoparticles for biofilm treatment,12,All,HB43 peptide
+552,649,211,Developing antibacterial HB43 peptide-loaded chitosan nanoparticles for biofilm treatment,12,All,HB43 peptide
+553,650,211,Developing antibacterial HB43 peptide-loaded chitosan nanoparticles for biofilm treatment,12,All,HB43 peptide
+554,651,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,6,All,Lavender essential oil
+555,652,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+556,653,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+557,654,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+558,655,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+559,656,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+560,657,212,Dual-mode regulatory cross-linked chitosan nanocapsules for pH-responsive and controllable sustained release in textiles,3,All,Lavender essential oil
+561,659,214,Folic acid-modified chitosan nanoparticles for targeted delivery of a binuclear Co(II) complex in cancer therapy,9,All,A binuclear Co(II) complex
+562,660,215,Harnessing Helix aspersa mucins as an innovative gelling agent for the synthesis of Punica granatum peel extract-loaded chitosan nanoparticles (CSNPs-M) with enhanced biological properties,11,All,Punica granatum peel extract
+563,661,215,Harnessing Helix aspersa mucins as an innovative gelling agent for the synthesis of Punica granatum peel extract-loaded chitosan nanoparticles (CSNPs-M) with enhanced biological properties,8,All,Punica granatum peel extract
+564,18,10,"Highly Biocompatible Apigenin-Loaded Silk Fibroin Nanospheres: Preparation, Characterization, and Anti-Breast-Cancer Activity",3,All-global,Apigenin
+565,30,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All-reuse,Curcumin
+566,31,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All-reuse,Curcumin
+567,32,15,Liposome-based nanocapsules for the controlled release of dietary curcumin: PDDA and silica nanoparticle-coated DMPC liposomes enhance the f luorescence efficiency and anticancer activity of curcumin,5,All-reuse,Curcumin
+568,77,26,Dual‐Functionalized Pesticide Nanocapsule Delivery System with Improved Spreading Behavior and Enhanced Bioactivity,5,All-global,Validamycin
+569,78,26,Dual‐Functionalized Pesticide Nanocapsule Delivery System with Improved Spreading Behavior and Enhanced Bioactivity,5,All-global,Thifluzamide
+570,115,43,Photocuring Hyaluronic Acid/Silk Fibroin Hydrogel Containing Curcumin Loaded CHITOSAN Nanoparticles for the Treatment of MG-63 Cells and ME3T3-E1 Cells,3,All-global,Curcumin
+571,143,56,Toxicity evaluation of 6-mercaptopurine-Chitosan nanoparticles in rats,4,All-global,6-mercaptopurine
+572,145,57,Polydopamine Nanosphere with In-Situ Loaded Gentamicin and Its Antimicrobial Activity,7,All-global,Gentamycin
+573,146,57,Polydopamine Nanosphere with In-Situ Loaded Gentamicin and Its Antimicrobial Activity,7,All-global,Gentamycin
+574,147,57,Polydopamine Nanosphere with In-Situ Loaded Gentamicin and Its Antimicrobial Activity,7,All-global,Gentamycin
+575,156,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All-reuse,Paclitaxel
+576,157,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All-reuse,Lapatinib
+577,158,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All-reuse,Paclitaxel
+578,159,62,Rapid Self-Assembly of Polymer Nanoparticles for Synergistic Codelivery of Paclitaxel and Lapatinib via Flash NanoPrecipitation,3,All-reuse,Lapatinib
+579,173,68,Conducting polymer nanoparticles for a voltage-controlled release of pharmacological chaperones,8,All-global,Pyrimethamine
+580,184,75,Bioinspired Theranostic Coordination Polymer Nanoparticles for Intranasal Dopamine Replacement in Parkinson’s Disease,5,All-global,Dopamine
+581,198,87,Acid-responsive endosomolytic polymeric nanoparticles with amplification of intracellular oxidative stress for prodrug delivery and activation,5,All-reuse,ProCPT
+582,200,87,Acid-responsive endosomolytic polymeric nanoparticles with amplification of intracellular oxidative stress for prodrug delivery and activation,5,All-reuse,ProCPT
+583,214,95,Preparation of Curdlan sulphate - Chitosan nanoparticles as a drug carrier to target Mycobacterium smegmatis infected macrophages,5,All-global,D-Pinitol
+584,216,95,Preparation of Curdlan sulphate - Chitosan nanoparticles as a drug carrier to target Mycobacterium smegmatis infected macrophages,5,All-global,D-Pinitol
+585,217,95,Preparation of Curdlan sulphate - Chitosan nanoparticles as a drug carrier to target Mycobacterium smegmatis infected macrophages,5,All-global,Rifampin
+586,312,124,Boron phenyl alanine targeted ionic liquid decorated chitosan nanoparticles for mitoxantrone delivery to glioma cell line,5,All-global,Mitoxantrone
+587,313,124,Boron phenyl alanine targeted ionic liquid decorated chitosan nanoparticles for mitoxantrone delivery to glioma cell line,5,All-global,Mitoxantrone
+588,315,124,Boron phenyl alanine targeted ionic liquid decorated chitosan nanoparticles for mitoxantrone delivery to glioma cell line,5,All-global,Mitoxantrone
+589,319,127,Preparation of Poly-Lactic-Co-Glycolic Acid Nanoparticles in a Dry Powder Formulation for Pulmonary Antigen Delivery,5,All-global,Ovalbumin
+590,323,131,Mannose-Modified Chitosan Poly(lactic-co-glycolic acid) Microspheres Act as a Mannose Receptor-Mediated Delivery System Enhancing the Immune Response,5,All-global,Ovalbumin
+591,324,131,Mannose-Modified Chitosan Poly(lactic-co-glycolic acid) Microspheres Act as a Mannose Receptor-Mediated Delivery System Enhancing the Immune Response,5,All-global,Ovalbumin
+592,325,131,Mannose-Modified Chitosan Poly(lactic-co-glycolic acid) Microspheres Act as a Mannose Receptor-Mediated Delivery System Enhancing the Immune Response,5,All-global,Ovalbumin
+593,327,133,Dual Functions of Riboflavin-functionalized Poly(lactic-co-glycolic acid) Nanoparticles for Enhanced Drug Delivery Efficiency and Photodynamic Therapy in Triple-negative Breast Cancer Cells,9,All-global,Doxorubicin
+594,328,133,Dual Functions of Riboflavin-functionalized Poly(lactic-co-glycolic acid) Nanoparticles for Enhanced Drug Delivery Efficiency and Photodynamic Therapy in Triple-negative Breast Cancer Cells,9,All-global,Doxorubicin
+595,343,138,Melatonin-loaded chitosan nanoparticles endows nitric oxide synthase 2 mediated anti-inflammatory activity in inflammatory bowel disease model,9,All-global,Melatonin
+596,344,138,Melatonin-loaded chitosan nanoparticles endows nitric oxide synthase 2 mediated anti-inflammatory activity in inflammatory bowel disease model,9,All-global,Melatonin
+597,345,138,Melatonin-loaded chitosan nanoparticles endows nitric oxide synthase 2 mediated anti-inflammatory activity in inflammatory bowel disease model,9,All-global,Melatonin
+598,349,141,Chitosan Nanoparticles Loaded with Truncated ORF2 Protein as an Oral Vaccine Candidate against Hepatitis E,7,All-global,Truncated ORF2 protein
+599,424,166,Biomedical Engineering on Smart Polymeric Nanoparticle−Hydrogel Platforms for Efficient Antibiotic Delivery against Bacterial-Infected Wounds,8,All-global,Rifampin
+600,495,183,Synergistically enhanced anticancer effect of codelivered curcumin and siPlk1 by stimuli-responsive α-lactalbumin nanospheres,5,All-global,Curcumin
+601,496,183,Synergistically enhanced anticancer effect of codelivered curcumin and siPlk1 by stimuli-responsive α-lactalbumin nanospheres,5,All-global,Curcumin
+602,497,183,Synergistically enhanced anticancer effect of codelivered curcumin and siPlk1 by stimuli-responsive α-lactalbumin nanospheres,5,All-global,Curcumin
+603,554,194,Mitochondria and Nuclei Dual-Targeted Hollow Carbon Nanospheres for Cancer Chemophotodynamic Synergistic Therapy,4,All-global,Doxorubicin HCL​
+604,555,194,Mitochondria and Nuclei Dual-Targeted Hollow Carbon Nanospheres for Cancer Chemophotodynamic Synergistic Therapy,4,All-global,Doxorubicin HCL​
+605,556,194,Mitochondria and Nuclei Dual-Targeted Hollow Carbon Nanospheres for Cancer Chemophotodynamic Synergistic Therapy,5,All-global,Doxorubicin HCL​
+606,565,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,IR-780 iodide
+607,566,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+608,567,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,IR-780 iodide
+609,568,195,Erythrocyte Membrane-Camouflaged IR780 and DTX Coloading Polymeric Nanoparticles for Imaging-Guided Cancer Photo−Chemo Combination Therapy,5,All-global,Docetaxel
+610,589,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+611,590,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+612,591,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+613,592,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+614,593,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+615,594,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+616,595,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+617,596,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+618,597,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+619,598,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+620,599,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+621,600,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+622,601,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+623,602,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+624,603,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
+625,604,201,Terbinafine for prostate cancer: development of coated zein nanospheres for ameliorated pro-apoptosis in PC3 cells,6,All-global,Terbinafine HCL
